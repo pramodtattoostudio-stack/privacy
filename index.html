@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy, Terms of Service, Refund Policy, and Data Deletion Guide for Perfect Face Editor (com.aifacestudio.app) by Pramod Studio." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy &amp; Legal — Perfect Face Editor | Pramod Studio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --surface-elevated: #ffffff;
+      --fg: #0f172a;
+      --fg-secondary: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --primary-soft: #eef2ff;
+      --primary-border: #c7d2fe;
+      --accent: #059669;
+      --accent-soft: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fde68a;
+      --danger: #be123c;
+      --danger-soft: #fff1f2;
+      --danger-border: #fecdd3;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-subtle: #1e293b;
+      --surface-elevated: #162033;
+      --fg: #f8fafc;
+      --fg-secondary: #cbd5e1;
+      --muted: #94a3b8;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --primary: #818cf8;
+      --primary-hover: #a5b4fc;
+      --primary-soft: rgba(99, 102, 241, 0.14);
+      --primary-border: rgba(129, 140, 248, 0.35);
+      --accent: #34d399;
+      --accent-soft: rgba(16, 185, 129, 0.12);
+      --accent-border: rgba(52, 211, 153, 0.32);
+      --warn: #fbbf24;
+      --warn-soft: rgba(245, 158, 11, 0.12);
+      --warn-border: rgba(251, 191, 36, 0.3);
+      --danger: #fb7185;
+      --danger-soft: rgba(244, 63, 94, 0.12);
+      --danger-border: rgba(251, 113, 133, 0.32);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 12px 32px -8px rgba(0, 0, 0, 0.55);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--fg);
+      line-height: 1.72;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    code, .mono {
+      font-family: var(--font-mono);
+      font-size: 0.875em;
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--fg);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--fg);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--primary);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px 32px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #4f46e5, #8b5cf6, #10b981);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      color: var(--fg);
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      max-width: 70ch;
+      color: var(--fg-secondary);
+      font-size: 1rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--fg);
+      word-break: break-word;
+    }
+
+    .pkg-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    /* Trust Summary Cards */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .trust-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .trust-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .trust-badge.indigo {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+    }
+
+    .trust-badge.amber {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .trust-title {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--fg);
+      margin: 0;
+    }
+
+    .trust-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--fg-secondary);
+    }
+
+    /* Primary Tab Bar */
+    .tab-bar-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .tab-bar {
+      display: inline-flex;
+      gap: 6px;
+      padding: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--fg-secondary);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--fg);
+      background: var(--surface-subtle);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+    }
+
+    .quick-delete-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--danger);
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: filter 0.15s ease;
+    }
+
+    .quick-delete-link:hover {
+      text-decoration: none;
+      filter: brightness(0.96);
+    }
+
+    /* Two-column Workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Sticky Sidebar TOC */
+    .toc-sidebar {
+      position: sticky;
+      top: 84px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-heading {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--fg-secondary);
+      border-left: 2px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background: var(--surface-subtle);
+      color: var(--fg);
+      text-decoration: none;
+    }
+
+    .toc-list a.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-left-color: var(--primary);
+      font-weight: 600;
+    }
+
+    .mobile-toc {
+      display: none;
+      margin-bottom: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+    }
+
+    .mobile-toc summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--fg);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-toc summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .mobile-toc .toc-list {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Reading Sheet */
+    .doc-sheet {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeSlide 0.22s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .panel-header {
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .panel-header h2 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+      color: var(--fg);
+    }
+
+    .panel-header p {
+      margin: 0;
+      color: var(--fg-secondary);
+      max-width: 68ch;
+    }
+
+    section.policy-section {
+      padding-bottom: 26px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section.policy-section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    section.policy-section h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      letter-spacing: -0.015em;
+      color: var(--fg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 7px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    section.policy-section h4 {
+      margin: 18px 0 8px;
+      font-size: 0.98rem;
+      color: var(--fg);
+    }
+
+    section.policy-section p {
+      margin: 0 0 12px;
+      color: var(--fg-secondary);
+      max-width: 72ch;
+    }
+
+    section.policy-section ul,
+    section.policy-section ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--fg-secondary);
+      max-width: 72ch;
+    }
+
+    section.policy-section li {
+      margin-bottom: 7px;
+    }
+
+    section.policy-section strong {
+      color: var(--fg);
+    }
+
+    /* Callout Boxes */
+    .callout {
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0;
+      border: 1px solid var(--primary-border);
+      background: var(--primary-soft);
+    }
+
+    .callout.emerald {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+    }
+
+    .callout.amber {
+      border-color: var(--warn-border);
+      background: var(--warn-soft);
+    }
+
+    .callout.rose {
+      border-color: var(--danger-border);
+      background: var(--danger-soft);
+    }
+
+    .callout-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--fg);
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .callout p:last-child,
+    .callout ul:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Data & Permissions Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    thead {
+      background: var(--surface-subtle);
+    }
+
+    th {
+      padding: 12px 14px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--fg-secondary);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-opt {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+    }
+
+    .badge-req {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .badge-no {
+      background: var(--surface-subtle);
+      color: var(--muted);
+      border: 1px solid var(--border-strong);
+    }
+
+    /* Contact Card */
+    .contact-card {
+      margin-top: 16px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .contact-details p {
+      margin: 0 0 4px;
+    }
+
+    .contact-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    .site-footer {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 24px 20px 44px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(18px);
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    [data-theme="dark"] .toast {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-sidebar {
+        display: none;
+      }
+
+      .mobile-toc {
+        display: block;
+      }
+
+      .doc-sheet {
+        padding: 24px 20px;
+      }
+
+      .hero {
+        padding: 24px 20px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar-actions .btn-label-hide-sm {
+        display: none;
+      }
+
+      .tab-bar {
+        width: 100%;
+      }
+
+      .tab-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 9px 12px;
+        font-size: 0.84rem;
+      }
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+
+      .topbar,
+      .tab-bar-wrap,
+      .toc-sidebar,
+      .mobile-toc,
+      .contact-actions,
+      .toast {
+        display: none !important;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .hero,
+      .doc-sheet,
+      .trust-card,
+      .callout,
+      .contact-card {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+
+      .workspace {
+        display: block;
+      }
+
+      .tab-panel {
+        display: block !important;
+        page-break-before: always;
+      }
+
+      .tab-panel:first-of-type {
+        page-break-before: auto;
+      }
+
+      a {
+        color: #1e293b !important;
+        text-decoration: underline;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Perfect Face Editor</span>
+          <span class="brand-sub">Legal &amp; Privacy Center · Pramod Studio</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="copyEmailTopBtn" aria-label="Copy support email address">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span class="btn-label-hide-sm">Copy Email</span>
+        </button>
+
+        <button type="button" class="btn" id="printBtn" aria-label="Print or save as PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span class="btn-label-hide-sm">Print / PDF</span>
+        </button>
+
+        <button type="button" class="btn" id="themeToggleBtn" aria-label="Toggle dark mode">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Identity Header -->
+    <section class="hero" aria-label="Application identity and legal summary">
+      <div class="hero-eyebrow">Official Google Play Legal Documentation</div>
+      <h1>Privacy Policy, Terms &amp; Refund Policy</h1>
+      <p class="hero-lead">
+        This page explains how <strong>Pramod Studio</strong> collects, processes, protects, and deletes data for the
+        Android application <strong>Perfect Face Editor</strong>, including our on-device facial landmark tools,
+        AI portrait editing features, optional cloud account sync, and <strong>Google AdMob</strong> advertising.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Application Name</span>
+          <span class="meta-value">Perfect Face Editor</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer / Publisher</span>
+          <span class="meta-value">Pramod Studio</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Android Package Name</span>
+          <span class="meta-value"><span class="pkg-pill">com.aifacestudio.app</span></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective &amp; Updated Date</span>
+          <span class="meta-value">November 30, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Privacy &amp; Support Email</span>
+          <span class="meta-value"><a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- At-a-Glance Privacy Highlights -->
+    <section class="trust-grid" aria-label="Key privacy highlights">
+      <article class="trust-card">
+        <div class="trust-head">
+          <span class="trust-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0" />
+            </svg>
+          </span>
+          <h2 class="trust-title">No Biometric ID</h2>
+        </div>
+        <p class="trust-desc">
+          ML Kit facial landmarks run 100% on-device to place makeup and edits accurately—never for facial recognition or identity tracking.
+        </p>
+      </article>
+
+      <article class="trust-card">
+        <div class="trust-head">
+          <span class="trust-badge indigo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+          </span>
+          <h2 class="trust-title">Zero Storage Permission</h2>
+        </div>
+        <p class="trust-desc">
+          Uses the system Android Photo Picker so the app only accesses the exact photo you choose—never your entire photo library.
+        </p>
+      </article>
+
+      <article class="trust-card">
+        <div class="trust-head">
+          <span class="trust-badge amber" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+            </svg>
+          </span>
+          <h2 class="trust-title">Google AdMob Controls</h2>
+        </div>
+        <p class="trust-desc">
+          Ads are powered by Google AdMob. You can opt out of personalized ads or delete your Android Advertising ID anytime in Android Settings.
+        </p>
+      </article>
+
+      <article class="trust-card">
+        <div class="trust-head">
+          <span class="trust-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 6 5 6 21 6" />
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+              <path d="M10 11v6M14 11v6" />
+            </svg>
+          </span>
+          <h2 class="trust-title">Full Data Deletion</h2>
+        </div>
+        <p class="trust-desc">
+          Delete local projects immediately in-app or request permanent deletion of your account and cloud records anytime via email.
+        </p>
+      </article>
+    </section>
+
+    <!-- Tabs + Quick Data Deletion Jump -->
+    <div class="tab-bar-wrap">
+      <nav class="tab-bar" role="tablist" aria-label="Legal document sections">
+        <button type="button" class="tab-btn" role="tab" id="tab-privacy" aria-controls="panel-privacy" aria-selected="true" data-tab="privacy">
+          Privacy Policy
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-terms" aria-controls="panel-terms" aria-selected="false" data-tab="terms">
+          Terms of Service
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-refund" aria-controls="panel-refund" aria-selected="false" data-tab="refund">
+          Refund &amp; Cancellation
+        </button>
+      </nav>
+
+      <a href="#data-deletion" class="quick-delete-link" id="jumpDeletionLink">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="3 6 5 6 21 6" />
+          <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+        </svg>
+        Account &amp; Data Deletion
+      </a>
+    </div>
+
+    <!-- Mobile Jump Menu -->
+    <details class="mobile-toc" id="mobileToc">
+      <summary>
+        <span>Jump to section</span>
+        <span aria-hidden="true">&#9662;</span>
+      </summary>
+      <ul class="toc-list" id="mobileTocList"></ul>
+    </details>
+
+    <!-- Main Editorial Workspace -->
+    <div class="workspace">
+      <aside class="toc-sidebar" aria-label="Table of contents">
+        <h2 class="toc-heading">On this page</h2>
+        <ul class="toc-list" id="desktopTocList"></ul>
+      </aside>
+
+      <article class="doc-sheet">
+        <!-- ==================== TAB 1: PRIVACY POLICY ==================== -->
+        <div class="tab-panel active" id="panel-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+          <div class="panel-header">
+            <h2>Privacy Policy</h2>
+            <p>
+              Effective Date: <strong>November 30, 2026</strong> · Applies to <strong>Perfect Face Editor</strong>
+              (package <code class="mono">com.aifacestudio.app</code>), developed and published by <strong>Pramod Studio</strong>.
+            </p>
+          </div>
+
+          <section class="policy-section" id="pp-overview" data-toc="1. Overview">
+            <h3><span class="sec-num">1</span> Overview &amp; Scope</h3>
+            <p>
+              <strong>Pramod Studio</strong> ("we", "our", or "us") respects your privacy and is committed to protecting
+              your personal information. This Privacy Policy describes how <strong>Perfect Face Editor</strong>
+              (<code class="mono">com.aifacestudio.app</code>) collects, uses, processes, stores, and safeguards information
+              when you install or use our Android mobile application.
+            </p>
+            <p>
+              By using Perfect Face Editor, you agree to the practices described in this policy. If you do not agree with
+              this Privacy Policy, please discontinue use of the application and uninstall it from your device.
+            </p>
+          </section>
+
+          <section class="policy-section" id="pp-collection" data-toc="2. Information Collected">
+            <h3><span class="sec-num">2</span> Information We Collect</h3>
+            <p>
+              We follow data minimization principles and only process information required to deliver portrait editing,
+              optional account sync, security protection, and ad-supported access:
+            </p>
+            <ul>
+              <li>
+                <strong>User-Selected Photos &amp; Portraits:</strong> Photos you capture using the in-app camera or
+                select via the Android Photo Picker solely so you can apply makeup, hairstyle, retouching, and AI portrait edits.
+              </li>
+              <li>
+                <strong>Optional Account Information (Google Sign-In):</strong> If you choose to sign in using your Google
+                Account via Firebase Authentication and Android Credential Manager, we receive your display name, email
+                address, profile avatar URL, and a unique Firebase User ID (UID). You can use core editing features without
+                sharing unnecessary personal details.
+              </li>
+              <li>
+                <strong>Saved Preferences &amp; Project Metadata:</strong> When signed in, Cloud Firestore stores your
+                app preferences, favorite styles, saved project records, and subscription/usage status tied to your account.
+              </li>
+              <li>
+                <strong>Advertising &amp; Device Identifiers (Google AdMob):</strong> Our advertising partner Google AdMob
+                may collect the Android Advertising ID (AAID), IP address (for approximate region and invalid-traffic
+                detection), device model, OS version, and ad interaction metrics (impressions and clicks).
+              </li>
+              <li>
+                <strong>App Security &amp; Diagnostics:</strong> Firebase App Check tokens and standard crash/performance
+                diagnostics used solely to protect our AI services from abuse and maintain app stability.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="pp-face-data" data-toc="3. Face &amp; Portrait Data">
+            <h3><span class="sec-num">3</span> Face &amp; Portrait Data Disclosure</h3>
+            <div class="callout emerald">
+              <p class="callout-title">Google Play Face Data Transparency Summary</p>
+              <p>
+                <strong>Perfect Face Editor does NOT perform facial recognition, biometric identification, or user profiling.</strong>
+                We never create biometric templates, never sell face photos or facial coordinates, and never share face
+                data with advertisers or data brokers.
+              </p>
+            </div>
+            <ul>
+              <li>
+                <strong>On-Device Facial Landmark Detection (Google ML Kit):</strong> To accurately align live makeup,
+                lip color, eye enhancements, eyebrows, skin smoothing, and hairstyle regions, the app uses
+                <strong>Google ML Kit Face Detection</strong> directly <strong>on your device</strong>. ML Kit detects
+                temporary geometric coordinates (eyes, eyebrows, nose, mouth, cheeks, jawline) in active device memory
+                only. These coordinates are never transmitted as biometric identifiers and are discarded immediately when
+                your editing session closes.
+              </li>
+              <li>
+                <strong>User-Triggered Cloud AI Portrait Editing (Firebase AI Logic / Gemini):</strong> Only when you
+                explicitly choose to run a cloud AI edit or generative styling feature is your selected portrait image
+                and editing instruction transmitted securely over encrypted HTTPS (protected by Firebase App Check) to
+                Google's Firebase AI Logic infrastructure to generate your requested edit.
+              </li>
+              <li>
+                <strong>Retention &amp; Control:</strong> Temporary AI request inputs are processed strictly to fulfill
+                your edit request and return the styled portrait to your device. Your original and exported images remain
+                stored on your own device unless you explicitly share them. We do not use your personal photos to build
+                public galleries or train third-party advertising profiles.
+              </li>
+              <li>
+                <strong>Third-Party Sharing:</strong> Face photos are never shared with Google AdMob or any marketing
+                network. Cloud AI processing occurs exclusively via Google Cloud / Firebase AI Logic acting as our
+                technical infrastructure provider under encrypted transport.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="pp-permissions" data-toc="4. App Permissions">
+            <h3><span class="sec-num">4</span> Android Permissions We Use</h3>
+            <p>
+              Perfect Face Editor requests only least-privilege permissions strictly necessary for its features:
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Permission / API</th>
+                    <th>Type</th>
+                    <th>Purpose &amp; User Control</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code class="mono">android.permission.CAMERA</code></td>
+                    <td><span class="badge badge-opt">Optional Runtime</span></td>
+                    <td>Used only when you tap the in-app camera to take a portrait photo via CameraX. If denied, you can still edit photos picked from your gallery.</td>
+                  </tr>
+                  <tr>
+                    <td><code class="mono">android.permission.INTERNET</code> &amp; <code class="mono">ACCESS_NETWORK_STATE</code></td>
+                    <td><span class="badge badge-req">Standard</span></td>
+                    <td>Required to deliver cloud AI portrait edits (Firebase AI Logic), optional Google Sign-In/Firestore sync, network availability checks, and Google AdMob ads.</td>
+                  </tr>
+                  <tr>
+                    <td>Android System Photo Picker</td>
+                    <td><span class="badge badge-req">Zero Permission</span></td>
+                    <td>Allows you to pick individual photos without granting broad gallery access. We do <strong>not</strong> request <code class="mono">READ_EXTERNAL_STORAGE</code>, <code class="mono">READ_MEDIA_IMAGES</code>, or <code class="mono">READ_MEDIA_VIDEO</code>.</td>
+                  </tr>
+                  <tr>
+                    <td>Location, Contacts, Microphone, SMS</td>
+                    <td><span class="badge badge-no">Not Requested</span></td>
+                    <td>Perfect Face Editor does not request or access precise GPS location, contacts, call logs, SMS, or microphone audio.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="policy-section" id="pp-ads" data-toc="5. Advertising (Google AdMob)">
+            <h3><span class="sec-num">5</span> Advertising &amp; Google AdMob</h3>
+            <p>
+              To keep core portrait editing features accessible, Perfect Face Editor displays advertisements provided by
+              <strong>Google AdMob</strong> (operated by Google LLC), which may include banner, interstitial, or
+              optional rewarded ads.
+            </p>
+            <ul>
+              <li>
+                <strong>Data Processed by Google AdMob:</strong> Google AdMob and its certified ad technology partners may
+                automatically collect and process device and advertising data—such as your <strong>Android Advertising ID
+                (AAID)</strong>, IP address, app interaction events, crash/diagnostic signals, and approximate location
+                derived from IP—to deliver relevant or non-personalized ads, cap ad frequency, measure ad performance,
+                and prevent fraud or invalid traffic.
+              </li>
+              <li>
+                <strong>No Face Data Used for Ads:</strong> Your portraits, camera frames, and facial landmark coordinates
+                are <strong>never</strong> shared with Google AdMob or used for ad targeting.
+              </li>
+              <li>
+                <strong>Google Policies:</strong> Learn more about how Google uses data from partner apps at
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>,
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Privacy &amp; Terms</a>, and
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+              </li>
+            </ul>
+
+            <div class="callout amber">
+              <p class="callout-title">How to Opt Out of Personalized Ads on Android</p>
+              <p>
+                You can limit ad personalization or delete your advertising identifier at any time directly on your Android device:
+              </p>
+              <ul>
+                <li>Open <strong>Settings</strong> &rarr; <strong>Google</strong> &rarr; <strong>Ads</strong> (or <strong>Privacy</strong> &rarr; <strong>Ads</strong>).</li>
+                <li>Tap <strong>Delete advertising ID</strong> or enable <strong>Opt out of Ads Personalization</strong> / <strong>Reset advertising ID</strong>.</li>
+                <li>You may also manage Google ad preferences online at <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="policy-section" id="pp-third-party" data-toc="6. Third-Party SDKs">
+            <h3><span class="sec-num">6</span> Third-Party Services &amp; SDKs</h3>
+            <p>
+              Perfect Face Editor integrates trusted Google and Firebase SDKs to operate reliably and securely. Each
+              provider governs its processing under its own privacy terms:
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Service / SDK</th>
+                    <th>Provider</th>
+                    <th>Function in App</th>
+                    <th>Privacy Reference</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Google AdMob</strong></td>
+                    <td>Google LLC</td>
+                    <td>In-app ad serving, measurement &amp; fraud prevention</td>
+                    <td><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">AdMob / Ads Policy</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google ML Kit Face Detection</strong></td>
+                    <td>Google LLC</td>
+                    <td>100% on-device facial landmark &amp; contour detection</td>
+                    <td><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">ML Kit Terms</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Firebase AI Logic (Gemini)</strong></td>
+                    <td>Google / Firebase</td>
+                    <td>Encrypted cloud AI portrait editing on user request</td>
+                    <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Firebase Auth &amp; Google Sign-In</strong></td>
+                    <td>Google / Firebase</td>
+                    <td>Optional account login via Android Credential Manager</td>
+                    <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cloud Firestore &amp; App Check</strong></td>
+                    <td>Google / Firebase</td>
+                    <td>User-scoped preference/project sync &amp; anti-abuse verification</td>
+                    <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="policy-section" id="pp-security" data-toc="7. Security &amp; Retention">
+            <h3><span class="sec-num">7</span> Data Storage, Security &amp; Retention</h3>
+            <ul>
+              <li>
+                <strong>Encryption in Transit:</strong> All communications between Perfect Face Editor, Firebase services,
+                AI endpoints, and Google AdMob are encrypted using industry-standard HTTPS/TLS.
+              </li>
+              <li>
+                <strong>Access Controls:</strong> Cloud Firestore records are protected by strict user-authenticated
+                security rules so that signed-in users can only access their own account records.
+              </li>
+              <li>
+                <strong>Retention Periods:</strong> Local drafts and exported photos stay on your device until you delete
+                them or uninstall the app. Signed-in account profile and project metadata remain stored only while your
+                account is active and are permanently deleted upon account deletion request.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="data-deletion" data-toc="8. Account &amp; Data Deletion">
+            <h3><span class="sec-num">8</span> Account &amp; Data Deletion</h3>
+            <p>
+              You have full control over your data in <strong>Perfect Face Editor</strong> (<code class="mono">com.aifacestudio.app</code>).
+              You can delete your local files or request complete deletion of your account and cloud-synced data at any time:
+            </p>
+
+            <div class="callout rose">
+              <p class="callout-title">How to Delete Your Account &amp; Cloud Data</p>
+              <ol>
+                <li>
+                  <strong>Local Device Data:</strong> Delete saved edits directly from your device gallery or clear app
+                  storage / uninstall Perfect Face Editor from Android Settings to remove all local app files immediately.
+                </li>
+                <li>
+                  <strong>In-App Sign Out &amp; Account Removal:</strong> Open the <strong>Profile</strong> screen inside
+                  Perfect Face Editor to sign out or remove saved project items associated with your session.
+                </li>
+                <li>
+                  <strong>Permanent Account &amp; Cloud Data Deletion Request (Email):</strong> Send an email to
+                  <a href="mailto:pramodtattoostudio@gmail.com?subject=Data%20Deletion%20Request%20-%20Perfect%20Face%20Editor%20(com.aifacestudio.app)">pramodtattoostudio@gmail.com</a>
+                  from the Google email address linked to your app account with the subject line
+                  <code class="mono">Data Deletion Request - Perfect Face Editor</code>.
+                </li>
+              </ol>
+              <p>
+                <strong>What gets deleted:</strong> Your Firebase Authentication account record, Cloud Firestore user
+                profile, saved favorites, project metadata, and edit history logs. Verified requests are completed within
+                <strong>7 business days</strong> (and no later than 30 days), except for minimal billing/tax records if
+                legally required by applicable law or payment processor rules.
+              </p>
+            </div>
+          </section>
+
+          <section class="policy-section" id="pp-children" data-toc="9. Children's Privacy">
+            <h3><span class="sec-num">9</span> Children's Privacy</h3>
+            <p>
+              Perfect Face Editor is intended for a general audience and is <strong>not directed to children under the
+              age of 13</strong> (or under 16 in the EEA/UK, or under 18 without verifiable parental consent where
+              required by local law such as India's Digital Personal Data Protection Act). We do not knowingly collect
+              personal information from children. If you are a parent or guardian and believe your child has provided
+              personal information through our app, please contact us at
+              <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a> and we will promptly delete
+              such information.
+            </p>
+          </section>
+
+          <section class="policy-section" id="pp-rights" data-toc="10. Your Privacy Rights">
+            <h3><span class="sec-num">10</span> Your Privacy Rights (GDPR, CCPA &amp; DPDP Act)</h3>
+            <p>
+              Depending on your jurisdiction—including the European Economic Area (EEA), United Kingdom, California
+              (CCPA/CPRA), or India (Digital Personal Data Protection Act, 2023)—you may have the right to:
+            </p>
+            <ul>
+              <li>Request access to and a copy of the personal data we hold about your account.</li>
+              <li>Request correction of inaccurate personal information.</li>
+              <li>Request erasure/deletion of your account and cloud-stored data.</li>
+              <li>Withdraw consent for optional permissions (Camera) or personalized ads (Android Ads settings) at any time.</li>
+              <li><strong>No Sale of Personal Data:</strong> Pramod Studio does not sell your personal information or portrait photos to third parties.</li>
+            </ul>
+            <p>
+              To exercise any of these rights or lodge a privacy grievance, email us at
+              <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a>.
+            </p>
+          </section>
+
+          <section class="policy-section" id="pp-contact" data-toc="11. Updates &amp; Contact">
+            <h3><span class="sec-num">11</span> Policy Updates &amp; Contact Us</h3>
+            <p>
+              We may update this Privacy Policy periodically to reflect new app features, SDK updates, or legal
+              requirements. Any updates will be published on this page with a revised Effective Date.
+            </p>
+            <div class="contact-card">
+              <div class="contact-details">
+                <p><strong>Pramod Studio</strong> — Privacy &amp; Grievance Contact</p>
+                <p>App: Perfect Face Editor (<code class="mono">com.aifacestudio.app</code>)</p>
+                <p>Email: <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a></p>
+              </div>
+              <div class="contact-actions">
+                <a class="btn btn-primary" href="mailto:pramodtattoostudio@gmail.com?subject=Privacy%20Inquiry%20-%20Perfect%20Face%20Editor">Email Developer</a>
+                <button type="button" class="btn copy-email-btn">Copy Email</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- ==================== TAB 2: TERMS OF SERVICE ==================== -->
+        <div class="tab-panel" id="panel-terms" role="tabpanel" aria-labelledby="tab-terms">
+          <div class="panel-header">
+            <h2>Terms of Service</h2>
+            <p>
+              Effective Date: <strong>November 30, 2026</strong> · Governing your use of <strong>Perfect Face Editor</strong>
+              (<code class="mono">com.aifacestudio.app</code>) provided by <strong>Pramod Studio</strong>.
+            </p>
+          </div>
+
+          <section class="policy-section" id="tos-acceptance" data-toc="1. Acceptance">
+            <h3><span class="sec-num">1</span> Acceptance of Terms</h3>
+            <p>
+              By downloading, installing, or using <strong>Perfect Face Editor</strong>, you agree to be bound by these
+              Terms of Service and our Privacy Policy. If you are using the app on behalf of an organization or minor
+              under your legal guardianship, you confirm you have authority to accept these terms.
+            </p>
+          </section>
+
+          <section class="policy-section" id="tos-use" data-toc="2. Acceptable Use">
+            <h3><span class="sec-num">2</span> Permitted Use &amp; Prohibited Conduct</h3>
+            <p>
+              Pramod Studio grants you a limited, non-exclusive, non-transferable, revocable license to use Perfect Face
+              Editor for personal, lawful, and creative photo editing. You agree that you will <strong>not</strong>:
+            </p>
+            <ul>
+              <li>Upload or edit photos of another person without their permission where prohibited by law or for harassment, defamation, or impersonation.</li>
+              <li>Create fraudulent government identification documents, deceptive deepfakes intended to mislead, or unlawful/harmful content.</li>
+              <li>Attempt to reverse engineer, decompile, bypass Firebase App Check protections, scrape AI endpoints, or disrupt service availability.</li>
+              <li>Use automated scripts or bots to generate fraudulent ad clicks or abuse free/paid AI editing quotas.</li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="tos-ownership" data-toc="3. Content Ownership">
+            <h3><span class="sec-num">3</span> Ownership of Your Photos &amp; App IP</h3>
+            <ul>
+              <li>
+                <strong>Your Photos:</strong> You retain full ownership of all original photographs you upload and the
+                edited portrait outputs you save to your device. You grant Pramod Studio only a temporary, limited
+                technical license to process your selected image exclusively to perform the edits you request.
+              </li>
+              <li>
+                <strong>App Intellectual Property:</strong> All app code, UI layouts, branding, presets, and design
+                elements of Perfect Face Editor belong to <strong>Pramod Studio</strong> and are protected by applicable
+                copyright and trademark laws.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="tos-ai" data-toc="4. AI Output Disclaimer">
+            <h3><span class="sec-num">4</span> AI Editing &amp; Creative Output Notice</h3>
+            <p>
+              AI-assisted makeup, hairstyle, and portrait transformations are generated algorithmically for creative and
+              entertainment purposes. Because AI results depend on image lighting, angle, resolution, and automated
+              models, Pramod Studio does not guarantee pixel-exact or error-free output on every image. You are solely
+              responsible for reviewing edited images before sharing or publishing them.
+            </p>
+          </section>
+
+          <section class="policy-section" id="tos-ads-subs" data-toc="5. Ads &amp; Subscriptions">
+            <h3><span class="sec-num">5</span> Advertisements &amp; Optional Paid Plans</h3>
+            <p>
+              Perfect Face Editor may display third-party ads via <strong>Google AdMob</strong> and may offer optional
+              paid subscriptions or premium upgrades (such as expanded AI editing tools or reduced ads). Prices, billing
+              cycles, and plan features are clearly displayed prior to purchase. Billing and refund rules are detailed
+              in our <a href="#refund" class="switch-tab-link" data-target-tab="refund">Refund &amp; Cancellation Policy</a>.
+            </p>
+          </section>
+
+          <section class="policy-section" id="tos-liability" data-toc="6. Warranty &amp; Liability">
+            <h3><span class="sec-num">6</span> Disclaimer of Warranties &amp; Limitation of Liability</h3>
+            <p>
+              Perfect Face Editor is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis
+              without warranties of any kind, whether express or implied. To the maximum extent permitted by applicable
+              law, Pramod Studio shall not be liable for indirect, incidental, consequential, or data-loss damages arising
+              from your use or inability to use the app, third-party ad networks, or temporary cloud AI downtime.
+            </p>
+          </section>
+
+          <section class="policy-section" id="tos-termination" data-toc="7. Termination &amp; Law">
+            <h3><span class="sec-num">7</span> Suspension, Termination &amp; Governing Law</h3>
+            <p>
+              We reserve the right to suspend or terminate access to cloud AI or account features if we detect abuse,
+              policy violations, or fraudulent activity. These Terms are governed by applicable laws of India, without
+              prejudice to mandatory consumer protection rights in your country of residence. Questions may be sent to
+              <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a>.
+            </p>
+          </section>
+        </div>
+
+        <!-- ==================== TAB 3: REFUND & CANCELLATION ==================== -->
+        <div class="tab-panel" id="panel-refund" role="tabpanel" aria-labelledby="tab-refund">
+          <div class="panel-header">
+            <h2>Refund &amp; Cancellation Policy</h2>
+            <p>
+              Effective Date: <strong>November 30, 2026</strong> · Clear billing, subscription cancellation, and refund
+              review terms for <strong>Perfect Face Editor</strong> (<code class="mono">com.aifacestudio.app</code>) by
+              <strong>Pramod Studio</strong>.
+            </p>
+          </div>
+
+          <section class="policy-section" id="rf-billing" data-toc="1. Plans &amp; Renewal">
+            <h3><span class="sec-num">1</span> Subscriptions &amp; Auto-Renewal</h3>
+            <p>
+              Core editing features of Perfect Face Editor are available for free (supported by Google AdMob). Optional
+              premium plans or subscriptions (such as Monthly or Yearly access) are billed upfront for the selected
+              period and renew automatically unless canceled at least 24 hours before the end of the current billing
+              cycle.
+            </p>
+          </section>
+
+          <section class="policy-section" id="rf-cancel" data-toc="2. How to Cancel">
+            <h3><span class="sec-num">2</span> How to Cancel a Subscription</h3>
+            <div class="callout">
+              <p class="callout-title">Canceling via Google Play Store</p>
+              <ol>
+                <li>Open the <strong>Google Play Store</strong> app on your Android device.</li>
+                <li>Tap your <strong>Profile icon</strong> in the top-right corner.</li>
+                <li>Go to <strong>Payments &amp; subscriptions</strong> &rarr; <strong>Subscriptions</strong>.</li>
+                <li>Select <strong>Perfect Face Editor</strong> and tap <strong>Cancel subscription</strong>.</li>
+              </ol>
+              <p>
+                Simply uninstalling the app does not automatically cancel an active subscription. After cancellation,
+                premium access remains active through the end of your already-paid billing cycle.
+              </p>
+            </div>
+          </section>
+
+          <section class="policy-section" id="rf-eligibility" data-toc="3. Refund Eligibility">
+            <h3><span class="sec-num">3</span> Refund Eligibility</h3>
+            <p>
+              Because digital features and cloud AI processing credits are made available immediately upon activation,
+              refund eligibility follows Google Play Billing rules and verified billing-error review:
+            </p>
+            <ul>
+              <li>
+                <strong>Google Play Purchases:</strong> Purchases billed through Google Play are covered by
+                <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play's Refund Policy</a>.
+                You may request a refund directly through your Google Play account within Google Play's eligible window.
+              </li>
+              <li>
+                <strong>Duplicate Charges or Technical Billing Errors:</strong> If you were charged twice for the same
+                period, or if a verified payment failed to unlock your premium entitlement due to a technical issue on
+                our side, we will restore your access or process a full refund after verification.
+              </li>
+              <li>
+                <strong>Non-Refundable Cases:</strong> Partial refunds for unused days in an already-started billing
+                period after substantial AI/feature usage, or failure to cancel a renewal before the renewal date, are
+                generally not eligible except where required by local consumer protection law.
+              </li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="rf-request" data-toc="4. Request a Refund">
+            <h3><span class="sec-num">4</span> How to Submit a Refund Review Request</h3>
+            <p>
+              To request assistance with a billing issue or refund review from <strong>Pramod Studio</strong>, please
+              email <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a> within
+              <strong>7 days</strong> of the charge and include:
+            </p>
+            <ul>
+              <li>The email address associated with your Google Play / Perfect Face Editor account.</li>
+              <li>Your Google Play Order ID (e.g., <code class="mono">GPA.XXXX-XXXX-XXXX-XXXXX</code>) or payment receipt reference.</li>
+              <li>The transaction date, amount charged, and a brief explanation of the issue.</li>
+            </ul>
+            <p>
+              <strong>Review &amp; Payout Timeline:</strong> We review all billing inquiries within
+              <strong>3–5 business days</strong>. Approved refunds are returned to your original payment method; actual
+              posting time depends on Google Play, your bank, or your card issuer (typically 5–10 business days).
+            </p>
+          </section>
+
+          <section class="policy-section" id="rf-contact" data-toc="5. Billing Support">
+            <h3><span class="sec-num">5</span> Billing Support &amp; Data Deletion</h3>
+            <p>
+              Need to delete your account or cloud data alongside canceling a plan? Visit the
+              <a href="#data-deletion" class="switch-tab-link" data-target-tab="privacy" data-target-anchor="data-deletion">Account &amp; Data Deletion</a>
+              section in our Privacy Policy.
+            </p>
+            <div class="contact-card">
+              <div class="contact-details">
+                <p><strong>Pramod Studio</strong> — Billing &amp; Refund Support</p>
+                <p>App: Perfect Face Editor (<code class="mono">com.aifacestudio.app</code>)</p>
+                <p>Email: <a href="mailto:pramodtattoostudio@gmail.com">pramodtattoostudio@gmail.com</a></p>
+              </div>
+              <div class="contact-actions">
+                <a class="btn btn-primary" href="mailto:pramodtattoostudio@gmail.com?subject=Refund%20Request%20-%20Perfect%20Face%20Editor%20(com.aifacestudio.app)">Request Refund Help</a>
+                <button type="button" class="btn copy-email-btn">Copy Email</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      &copy; 2026 <strong>Pramod Studio</strong>. All rights reserved. · <strong>Perfect Face Editor</strong> (<code class="mono">com.aifacestudio.app</code>)
+    </div>
+    <div class="footer-links">
+      <a href="#privacy" class="switch-tab-link" data-target-tab="privacy">Privacy Policy</a>
+      <a href="#terms" class="switch-tab-link" data-target-tab="terms">Terms of Service</a>
+      <a href="#refund" class="switch-tab-link" data-target-tab="refund">Refund Policy</a>
+      <a href="#data-deletion" class="switch-tab-link" data-target-tab="privacy" data-target-anchor="data-deletion">Delete Data</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const SUPPORT_EMAIL = "pramodtattoostudio@gmail.com";
+      const tabs = ["privacy", "terms", "refund"];
+      const tabButtons = document.querySelectorAll(".tab-btn");
+      const tabPanels = document.querySelectorAll(".tab-panel");
+      const desktopTocList = document.getElementById("desktopTocList");
+      const mobileTocList = document.getElementById("mobileTocList");
+      const mobileTocDetails = document.getElementById("mobileToc");
+      const toastEl = document.getElementById("toast");
+      const themeToggleBtn = document.getElementById("themeToggleBtn");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeIcon = document.getElementById("themeIcon");
+
+      let activeTab = "privacy";
+      let toastTimer = null;
+      let scrollObserver = null;
+
+      function showToast(message) {
+        toastEl.textContent = message;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2400);
+      }
+
+      function copySupportEmail() {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(SUPPORT_EMAIL).then(function () {
+            showToast("Copied " + SUPPORT_EMAIL);
+          }).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      }
+
+      function fallbackCopy() {
+        const input = document.createElement("textarea");
+        input.value = SUPPORT_EMAIL;
+        input.setAttribute("readonly", "");
+        input.style.position = "fixed";
+        input.style.opacity = "0";
+        document.body.appendChild(input);
+        input.select();
+        try {
+          document.execCommand("copy");
+          showToast("Copied " + SUPPORT_EMAIL);
+        } catch (err) {
+          showToast("Email: " + SUPPORT_EMAIL);
+        }
+        document.body.removeChild(input);
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        const isDark = theme === "dark";
+        themeLabel.textContent = isDark ? "Light" : "Dark";
+        themeToggleBtn.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+        themeIcon.innerHTML = isDark
+          ? '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      function initTheme() {
+        let saved = null;
+        try {
+          saved = localStorage.getItem("pfe_legal_theme");
+        } catch (e) {}
+        if (saved === "dark" || saved === "light") {
+          applyTheme(saved);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          applyTheme("dark");
+        } else {
+          applyTheme("light");
+        }
+      }
+
+      function buildTocForPanel(panelEl) {
+        desktopTocList.innerHTML = "";
+        mobileTocList.innerHTML = "";
+        const sections = panelEl.querySelectorAll("section.policy-section[id]");
+
+        sections.forEach(function (sec, index) {
+          const title = sec.getAttribute("data-toc") || sec.querySelector("h3").textContent.trim();
+          const href = "#" + sec.id;
+
+          [desktopTocList, mobileTocList].forEach(function (listEl, listIdx) {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = href;
+            a.textContent = title;
+            a.setAttribute("data-sec-id", sec.id);
+            if (index === 0) a.classList.add("active");
+            if (listIdx === 1) {
+              a.addEventListener("click", function () {
+                mobileTocDetails.removeAttribute("open");
+              });
+            }
+            li.appendChild(a);
+            listEl.appendChild(li);
+          });
+        });
+
+        setupScrollSpy(sections);
+      }
+
+      function setActiveTocLink(secId) {
+        document.querySelectorAll(".toc-list a").forEach(function (link) {
+          if (link.getAttribute("data-sec-id") === secId) {
+            link.classList.add("active");
+          } else {
+            link.classList.remove("active");
+          }
+        });
+      }
+
+      function setupScrollSpy(sections) {
+        if (scrollObserver) {
+          scrollObserver.disconnect();
+        }
+        if (!("IntersectionObserver" in window)) return;
+
+        scrollObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                setActiveTocLink(entry.target.id);
+              }
+            });
+          },
+          { rootMargin: "-15% 0px -70% 0px", threshold: 0.01 }
+        );
+
+        sections.forEach(function (sec) {
+          scrollObserver.observe(sec);
+        });
+      }
+
+      function activateTab(tabName, options) {
+        const opts = options || {};
+        if (tabs.indexOf(tabName) === -1) tabName = "privacy";
+        activeTab = tabName;
+
+        tabButtons.forEach(function (btn) {
+          const selected = btn.getAttribute("data-tab") === tabName;
+          btn.setAttribute("aria-selected", selected ? "true" : "false");
+        });
+
+        let activePanel = null;
+        tabPanels.forEach(function (panel) {
+          const isMatch = panel.id === "panel-" + tabName;
+          panel.classList.toggle("active", isMatch);
+          if (isMatch) activePanel = panel;
+        });
+
+        if (activePanel) {
+          buildTocForPanel(activePanel);
+        }
+
+        if (opts.updateHash !== false) {
+          const targetHash = opts.anchor ? "#" + opts.anchor : "#" + tabName;
+          if (window.location.hash !== targetHash && history.replaceState) {
+            history.replaceState(null, "", targetHash);
+          }
+        }
+
+        if (opts.anchor) {
+          const targetEl = document.getElementById(opts.anchor);
+          if (targetEl) {
+            setTimeout(function () {
+              targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+              setActiveTocLink(opts.anchor);
+            }, 40);
+          }
+        }
+      }
+
+      function handleHashRoute() {
+        const rawHash = (window.location.hash || "").replace(/^#/, "").trim();
+        if (!rawHash) {
+          activateTab("privacy", { updateHash: false });
+          return;
+        }
+        if (tabs.indexOf(rawHash) !== -1) {
+          activateTab(rawHash, { updateHash: false });
+          return;
+        }
+        const target = document.getElementById(rawHash);
+        if (target) {
+          const ownerPanel = target.closest(".tab-panel");
+          if (ownerPanel) {
+            const ownerTab = ownerPanel.id.replace("panel-", "");
+            activateTab(ownerTab, { updateHash: false, anchor: rawHash });
+            return;
+          }
+        }
+        activateTab("privacy", { updateHash: false });
+      }
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activateTab(btn.getAttribute("data-tab"), { updateHash: true });
+        });
+      });
+
+      document.querySelectorAll(".switch-tab-link").forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetTab = link.getAttribute("data-target-tab");
+          const targetAnchor = link.getAttribute("data-target-anchor");
+          activateTab(targetTab, { updateHash: true, anchor: targetAnchor || null });
+          if (!targetAnchor) {
+            document.querySelector(".doc-sheet").scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      document.getElementById("jumpDeletionLink").addEventListener("click", function (e) {
+        e.preventDefault();
+        activateTab("privacy", { updateHash: true, anchor: "data-deletion" });
+      });
+
+      document.getElementById("copyEmailTopBtn").addEventListener("click", copySupportEmail);
+      document.querySelectorAll(".copy-email-btn").forEach(function (btn) {
+        btn.addEventListener("click", copySupportEmail);
+      });
+
+      document.getElementById("printBtn").addEventListener("click", function () {
+        window.print();
+      });
+
+      themeToggleBtn.addEventListener("click", function () {
+        const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        applyTheme(next);
+        try {
+          localStorage.setItem("pfe_legal_theme", next);
+        } catch (e) {}
+      });
+
+      window.addEventListener("hashchange", handleHashRoute);
+
+      initTheme();
+      handleHashRoute();
+    })();
+  </script>
+</body>
+</html>
